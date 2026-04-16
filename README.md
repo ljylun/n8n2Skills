@@ -4,6 +4,10 @@
 
 source:https://n8n.io/workflows/14171-create-childrens-ai-story-videos-from-drawings-and-auto-publish-to-youtube-with-blotato/
 
+
+当前有两份说明文档（根目录 skill.md + .trae/.../SKILL.md ），建议明确分工：前者面向项目成员，后者面向技能调用规范。
+
+
 重构为：
 - `12` 个独立 Skill 类
 - `1` 个编排器（支持断点续跑）
